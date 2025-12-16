@@ -1,0 +1,12 @@
+langchain
+langchain-community
+langchain-openai
+faiss-cpu
+google-api-python-client
+google-auth
+google-auth-oauthlib
+python-dotenv
+tiktoken
+fastapi
+uvicorn
+streamlit
